@@ -252,6 +252,17 @@ motto: "Turning complex bugs into elegant digital experiences ✨"
   </p>
 </blockquote>
 
+<blockquote>
+  <h4>📦 <b>8th (Eighth Repository)</b>: <a href="https://github.com/Rashi-koiri/food-loop"><code>food-loop</code></a> <img src="https://img.shields.io/badge/Public-238636?style=flat-square&logo=github" alt="Public" /></h4>
+  <p>📝 Exciting project in active development.</p>
+  <p>
+    <img src="https://img.shields.io/badge/Language-JavaScript-6366f1?style=flat-square" alt="Language" />
+    <img src="https://img.shields.io/badge/Stars-⭐%200-yellow?style=flat-square" alt="Stars" />
+    <img src="https://img.shields.io/badge/Created-Dec%2027,%202026-blue?style=flat-square" alt="Date" />
+    <a href="https://github.com/Rashi-koiri/food-loop"><img src="https://img.shields.io/badge/Explore-View%20Repository%20↗-success?style=flat-square" alt="Explore" /></a>
+  </p>
+</blockquote>
+
 </div>
 
 
@@ -264,6 +275,7 @@ motto: "Turning complex bugs into elegant digital experiences ✨"
 | <b>5th Repo</b> | [`Soil_detection_prediction_crops`](https://github.com/Rashi-koiri/Soil_detection_prediction_crops) | `Python` | Nov 23, 2026 | [Open Repo ↗](https://github.com/Rashi-koiri/Soil_detection_prediction_crops) |
 | <b>6th Repo</b> | [`All_Python_Codes`](https://github.com/Rashi-koiri/All_Python_Codes) | `Python` | Dec 19, 2026 | [Open Repo ↗](https://github.com/Rashi-koiri/All_Python_Codes) |
 | <b>7th Repo</b> | [`Food_Loop`](https://github.com/Rashi-koiri/Food_Loop) | `JavaScript` | Dec 19, 2026 | [Open Repo ↗](https://github.com/Rashi-koiri/Food_Loop) |
+| <b>8th Repo</b> | [`food-loop`](https://github.com/Rashi-koiri/food-loop) | `JavaScript` | Dec 27, 2026 | [Open Repo ↗](https://github.com/Rashi-koiri/food-loop) |
 
 
 <!-- REPOSITORIES_TIMELINE:END -->
